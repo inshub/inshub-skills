@@ -1,0 +1,16 @@
+# 依赖
+node_modules/
+
+# 配置文件（包含敏感信息）
+config.json
+
+# 生成的图片
+*.jpg
+*.png
+*.jpeg
+
+# 日志
+*.log
+
+# 环境变量
+.env

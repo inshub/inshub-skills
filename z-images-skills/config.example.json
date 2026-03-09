@@ -1,0 +1,5 @@
+{
+  "apiKey": "your-modelscope-api-key-here",
+  "model": "Tongyi-MAI/Z-Image-Turbo",
+  "defaultRatio": "1:1"
+}
